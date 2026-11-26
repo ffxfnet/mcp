@@ -93,14 +93,14 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 
 ## Tools
 
-72 tools in version 1.14.1. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
+72 tools in version 1.15.0. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
 
 ### Catalogue (no key)
 
 | Tool | What it does |
 |---|---|
 | `list_regions` | Where machines can run. |
-| `list_plans` | Plans with their resources and prices (hourly and monthly, in CAD). |
+| `list_plans` | Plans with their resources and prices (hourly and monthly, in CAD), and the extra disk sizes each one offers with their price. |
 | `list_images` | Operating systems and ready-to-use application images. |
 
 ### Account and SSH keys
@@ -120,7 +120,7 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 | `get_vm` | One machine: status, IPv4, IPv6 /64, specs, traffic (Internet only, this traffic month: used_gb, limit_gb, period_ends_at), billing, suspension. |
 | `get_vm_metrics` | CPU, memory, disk and network as measured from outside the machine. |
 | `estimate_vm` | Runs every check of create_vm and prices it, without creating anything: would_succeed, hourly rate, monthly price, credit required. |
-| `create_vm` | Orders a machine and spends credit (hourly) or raises an invoice (monthly). |
+| `create_vm` | Orders a machine and spends credit (hourly) or raises an invoice (monthly). `extra_disk_gb` adds 10 to 50 GB to the plan's system disk. |
 | `power_vm` | start, shutdown (clean ACPI), reboot, or stop (hard power-off). |
 | `rename_vm` | Changes the hostname, inside the guest and in the console. |
 | `reinstall_vm` | ERASES THE DISK and redeploys another image. |
