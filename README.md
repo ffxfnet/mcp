@@ -93,7 +93,7 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 
 ## Tools
 
-73 tools in version 1.16.0. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
+75 tools in version 1.17.0. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
 
 ### Catalogue (no key)
 
@@ -187,6 +187,8 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 | `restore_database` | Creates a NEW database, billed like any other, holding the data as it was at a given minute of the source's restore window (list_database_backups; Valkey: the last snapshot before that minute), with the same users and passwords. |
 | `fork_database` | Creates a NEW database, billed like any other, whose data is an instant copy of this one (for a test or staging copy), with the same users and passwords. |
 | `detach_database_fork` | Gives a linked fork its own copy of the data; the database is unavailable for about 30 seconds, then its backups start. |
+| `create_database_replica` | Adds a read replica to a PostgreSQL database: a NEW database of the same size, billed like any other, that follows it continuously and only serves reads. |
+| `promote_database_replica` | Turns a read replica into an independent, writable database, for good; its own backups start right after. |
 | `resize_database` | Moves the database to a LARGER size (more vCPU, memory and included disk; see get_database_options): same data, users, names and addresses. |
 | `delete_database` | DELETES the database and its data; billing stops. |
 | `update_database` | Any of: the name; the weekly maintenance window (day 0 = Sunday, start hour, Montréal time, 2 hours long; minor updates, usually under 2 minutes of downtime); the disk cap (the disk grows by itself at 80 % full, up to the cap; disk beyond what the size includes is billed per GB); on Valkey, the eviction policy. |
