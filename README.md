@@ -93,7 +93,7 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 
 ## Tools
 
-76 tools in version 1.18.0. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
+76 tools in version 1.18.1. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
 
 ### Catalogue (no key)
 
