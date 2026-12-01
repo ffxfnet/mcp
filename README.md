@@ -93,7 +93,7 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 
 ## Tools
 
-76 tools in version 1.21.0. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
+77 tools in version 1.22.0. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
 
 ### Catalogue (no key)
 
@@ -123,6 +123,7 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 | `create_vm` | Orders a machine and spends credit (hourly) or raises an invoice (monthly). `extra_disk_gb` adds 10 to 50 GB to the plan's system disk. |
 | `power_vm` | start, shutdown (clean ACPI), reboot, or stop (hard power-off). |
 | `grow_vm_disk` | Makes the system disk of an existing machine larger, without stopping it: the same disk grown, never shrunk. Price it first with `dry_run`. |
+| `change_billing` | Moves a machine, database or load balancer to a longer billing period: hourly to monthly or yearly, monthly to yearly, never back. Takes a promo code; price it first with `dry_run`. |
 | `rename_vm` | Changes the hostname, inside the guest and in the console. |
 | `reinstall_vm` | ERASES THE DISK and redeploys another image. |
 | `eject_netboot_iso` | Takes the netboot.xyz ISO out of a machine reinstalled with the netboot image, once the OS is installed: the machine then boots from its disk only. |
