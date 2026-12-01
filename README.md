@@ -190,7 +190,7 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 | `detach_database_fork` | Gives a linked fork its own copy of the data; the database is unavailable for about 30 seconds, then its backups start. |
 | `create_database_replica` | Adds a read replica to a database (any engine): a NEW database of the same size, billed like any other, that follows it continuously and only serves reads. |
 | `promote_database_replica` | Turns a read replica into an independent, writable database, for good; its own backups start right after. |
-| `set_database_high_availability` | Adds or removes the standby of a database (any engine): kept up to date on separate hardware, it takes over automatically, in under a minute, if the database goes down. Billed like the database, by the hour. |
+| `set_database_high_availability` | Adds or removes the standby of a database (any engine): kept up to date on separate hardware, it takes over automatically, in under a minute, if the database goes down. Billed like the database, at the same period (the price doubles). |
 | `resize_database` | Moves the database to a LARGER size (more vCPU, memory and included disk; see get_database_options): same data, users, names and addresses. |
 | `delete_database` | DELETES the database and its data; billing stops. |
 | `update_database` | Any of: the name; the weekly maintenance window (day 0 = Sunday, start hour, Montréal time, 2 hours long; minor updates, usually under 2 minutes of downtime); the disk cap (the disk grows by itself at 80 % full, up to the cap; disk beyond what the size includes is billed per GB); on Valkey, the eviction policy. |
