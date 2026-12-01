@@ -3,7 +3,7 @@
   "name": "net.ffxf/cloud",
   "title": "FFxF",
   "description": "Create and manage VMs, managed databases, firewalls and load balancers in Montréal, Canada.",
-  "version": "1.22.0",
+  "version": "1.23.0",
   "websiteUrl": "https://ffxf.net/agents",
   "repository": {
     "url": "https://github.com/ffxfnet/mcp",
