@@ -93,7 +93,7 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 
 ## Tools
 
-77 tools in version 1.23.1. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
+77 tools in version 1.23.2. Each tool carries MCP annotations (read-only, destructive) so clients can ask before acting.
 
 ### Catalogue (no key)
 
@@ -203,7 +203,7 @@ Hourly machines draw on prepaid credit; monthly machines raise an invoice. Price
 | `create_logical_database` | Creates another database inside the managed database (like defaultdb), owned by the admin; up to 30. |
 | `delete_logical_database` | DROPS the logical database with everything in it (the backups keep it 7 days). |
 | `enable_extension` | PostgreSQL only: enables an extension such as pgvector, PostGIS or pg_trgm in one logical database. |
-| `disable_extension` | Drops the extension without CASCADE: if objects depend on it, it stays and get_database shows why in warning. |
+| `disable_extension` | Drops the extension without CASCADE: if objects depend on it, it stays and get_database shows a warning (a fixed sentence: it does not name the objects). |
 
 ### GitHub Actions runners
 
